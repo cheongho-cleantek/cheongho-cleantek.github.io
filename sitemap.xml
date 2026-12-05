@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://cheongho-cleantek.github.io/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/gimpo-window-hero.jpg</image:loc>
+      <image:title>청호클린텍 외벽·유리창 청소</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/gimpo-window.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/magok.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/dogok.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/deokeun.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/gasan.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/hanam-aircon.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/iro-hospital.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/krispy.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/samson-wax.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/tums-yeouido.jpg</image:loc>
+    </image:image>
+  </url>
+</urlset>
