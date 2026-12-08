@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cheongho-cleantek.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -36,9 +36,30 @@
     </image:image>
     <image:image>
       <image:loc>https://cheongho-cleantek.github.io/images/samson-wax.jpg</image:loc>
+      <image:title>고양 삼송 지식산업센터 바닥 왁스코팅</image:title>
     </image:image>
     <image:image>
       <image:loc>https://cheongho-cleantek.github.io/images/tums-yeouido.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/ilsan-wax.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/samson-wax.jpg</image:loc>
+      <image:title>일산·고양 지식산업센터 바닥 왁스코팅 시공</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/ilsan-cleaning.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/deokeun.jpg</image:loc>
+      <image:title>덕은지구 신축 상가 준공청소</image:title>
     </image:image>
   </url>
 </urlset>
