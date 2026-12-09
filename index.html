@@ -2117,7 +2117,8 @@ html.no-scroll{overflow:hidden}
   function extraById(id){ for(var i=0;i<EXTRAS.length;i++){ if(EXTRAS[i].id===id) return EXTRAS[i]; } return null; }
 
   var state = {type:'shop', size:40, region:'서울', addr:'', when:'가능한 빨리', extras:{}, name:'', phone:'', memo:''};
-  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/pharaoh1@hanmail.net';
+  /* 간편 견적 접수: FlowForm(flowform.to) 무료 폼 백엔드 — 서버·가입 없이 pharaoh1@hanmail.net 으로 전달 */
+  var FORM_ENDPOINT = 'https://flowform.to/pharaoh1@hanmail.net';
   var TEL_MAIN = 'tel:01045811524';
   var TEL_SUB = 'tel:01046685982';
   var sending = false;
@@ -2264,8 +2265,7 @@ html.no-scroll{overflow:hidden}
 
     var payload = {
       _subject: '[청호클린텍] 홈페이지 간편 견적 문의',
-      _template: 'table',
-      _captcha: 'false',
+      _gotcha: '',
       '고객명': state.name || '(미입력)',
       '연락처': prettyPhone(state.phone),
       '공간 유형': t.label,
@@ -2303,9 +2303,9 @@ html.no-scroll{overflow:hidden}
       try{ if(location.search.indexOf('debug=1') > -1) window.__quoteResponse = out; }catch(err){}
       if(!out.ok) throw new Error('HTTP ' + out.status);
       var flag = out.data ? out.data.success : null;
-      var msg = (out.data && out.data.message) || out.raw || '';
-      if(flag !== true && flag !== 'true' && !/activat/i.test(String(msg))){
-        throw new Error(String(msg || 'submit failed'));
+      var msg = (out.data && out.data.message) || '';
+      if(flag !== true && flag !== 'true'){
+        throw new Error(String(msg || out.raw || 'submit failed'));
       }
       sending = false;
       if(btn){ btn.disabled = true; btn.classList.add('is-done'); if(lbl) lbl.textContent = '접수 완료'; }
