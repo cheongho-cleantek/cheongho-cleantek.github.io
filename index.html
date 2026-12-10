@@ -532,6 +532,13 @@ img,svg{display:block;max-width:100%}
   .tb-nav{margin-left:auto}
   .tb-actions{margin-left:0}
 }
+/* 메뉴가 7개로 늘어 900~1140px 구간에서 상단이 넘치지 않도록 압축 */
+@media (min-width:900px) and (max-width:1139px){
+  .tb-in{gap:10px}
+  .tb-nav a{padding:.46em .45em;font-size:.8rem}
+  .brand-txt b{font-size:1.06rem}
+  .btn-call{padding:.48em .7em;font-size:.8rem}
+}
 
 /* ============ hero ============ */
 .hero{
