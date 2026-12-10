@@ -240,13 +240,17 @@ img,svg{display:block;max-width:100%}
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
 }
 .shot-tag .i{width:13px;height:13px;color:#8CEBD6}
-.shot-cap{position:absolute;z-index:2;left:16px;right:16px;bottom:14px;color:#fff}
+.shot-cap{position:absolute;z-index:2;left:16px;right:auto;max-width:54%;bottom:14px;color:#fff}
 .shot-cap b{display:block;font-size:.92rem;font-weight:800}
 .shot-cap span{display:block;font-size:.74rem;color:rgba(255,255,255,.72);margin-top:2px}
 .flow-float{
   position:absolute;z-index:3;right:-6px;bottom:-24px;width:min(250px,74%);
   background:#fff;color:var(--ink);border-radius:16px;padding:12px 13px;
   box-shadow:0 26px 60px -22px rgba(0,0,0,.65);border:1px solid rgba(11,26,36,.06);
+}
+@media (max-width:640px){
+  .flow-float{display:none}
+  .shot-cap{max-width:64%}
 }
 @media (min-width:940px){.flow-float{right:-18px;bottom:-30px}}
 .ff-head{display:flex;align-items:center;gap:.35em;font-size:.62rem;font-weight:800;letter-spacing:.06em;color:var(--brand-ink);text-transform:uppercase}
@@ -610,6 +614,7 @@ form .btn{margin-top:16px}
           <li><svg class="i" aria-hidden="true"><use href="#i-x"/></svg><span><b>배수 트레이·호스 점액</b><small>응축수가 고이는 곳이라 미끈한 때가 낍니다</small></span></li>
           <li><svg class="i" aria-hidden="true"><use href="#i-x"/></svg><span><b>케이스 안쪽 먼지</b><small>겉면을 닦아도 안쪽은 그대로 남습니다</small></span></li>
         </ul>
+        <p class="p-foot">필터는 매달 씻어도, 팬과 열교환기는 케이스를 열기 전에는 손이 닿지 않습니다.</p>
       </div>
       <div class="p-card is-after">
         <h3>분해 세척하면 <span class="badge">닿는 곳</span></h3>
