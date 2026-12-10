@@ -269,7 +269,10 @@ img,svg{display:block;max-width:100%}
 .rf-meta{font-size:.68rem;color:var(--muted);margin-top:2px}
 .rf-bar{display:flex;align-items:center;gap:6px;margin-top:9px}
 .rf-thumbs{display:flex;gap:4px}
-.rf-thumbs span{width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,#DDF1EA,#CFE3F7);border:1px solid rgba(11,26,36,.06)}
+.rf-thumbs span{width:26px;height:26px;border-radius:6px;border:1px solid rgba(11,26,36,.08);background-size:cover;background-position:center}
+.rf-thumbs span:nth-child(1){background-image:url('images/magok.jpg')}
+.rf-thumbs span:nth-child(2){background-image:url('images/samson-wax.jpg')}
+.rf-thumbs span:nth-child(3){background-image:url('images/iro-hospital.jpg')}
 .rf-count{font-size:.66rem;font-weight:700;color:var(--ink2)}
 .rf-check{display:flex;align-items:center;gap:5px;margin-top:8px;font-size:.68rem;font-weight:700;color:var(--brand-ink)}
 
@@ -315,7 +318,11 @@ img,svg{display:block;max-width:100%}
 .rc-items li{display:flex;align-items:flex-start;gap:.5em;font-size:.84rem;color:var(--ink2)}
 .rc-items .i{width:15px;height:15px;margin-top:2px;color:var(--brand);stroke-width:2.4}
 .rc-photos{display:flex;gap:5px;margin-top:14px}
-.rc-photos i{flex:1;display:block;height:44px;border-radius:8px;background:linear-gradient(140deg,#E3F2EC,#D8E6F6);border:1px solid rgba(11,26,36,.05)}
+.rc-photos i{flex:1;display:block;height:44px;border-radius:8px;border:1px solid rgba(11,26,36,.06);background-size:cover;background-position:center}
+.rc-photos i:nth-child(1){background-image:url('images/office-before.jpg')}
+.rc-photos i:nth-child(2){background-image:url('images/office-after.jpg')}
+.rc-photos i:nth-child(3){background-image:url('images/magok.jpg')}
+.rc-photos i:nth-child(4){background-image:url('images/gasan.jpg')}
 .rc-note{margin-top:12px;font-size:.74rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
 .rc-note b{color:var(--ink2)}
 
@@ -592,7 +599,6 @@ form .btn{margin-top:16px}
         <div class="shot">
           <img src="images/gasan.jpg" alt="가산 오피스 바닥과 유리창 청소 후 사무실 내부" width="880" height="550" fetchpriority="high" decoding="async">
           <span class="shot-tag"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>가산동 · 오피스</span>
-          <span class="shot-cap"><b>바닥·유리·화장실까지 한 번에</b><span>작업 전 확인 → 작업 → 사진으로 결과 공유</span></span>
         </div>
         <div class="report-float">
           <p class="rf-head"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>작업 리포트 도착</p>
