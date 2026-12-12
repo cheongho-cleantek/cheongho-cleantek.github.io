@@ -175,6 +175,10 @@ img,svg{display:block;max-width:100%}
 .top-tel .i{width:16px;height:16px}
 .top-cta{display:none}
 @media (min-width:720px){.top-cta{display:inline-flex;padding:.56em 1.1em;font-size:.85rem}}
+.top-blog{display:none;align-items:center;gap:.4em;text-decoration:none;font-size:.84rem;font-weight:800;color:var(--ink2);padding:.5em .7em;border-radius:999px;transition:background .16s,color .16s}
+.top-blog:hover{background:var(--brand-soft);color:var(--brand-ink)}
+.top-blog .i{width:15px;height:15px}
+@media (min-width:900px){.top-blog{display:inline-flex}}
 @media (max-width:519px){.top-tel span{display:none}.top-tel{padding:.5em;width:38px;height:38px;justify-content:center}}
 
 /* ================= hero ================= */
@@ -313,6 +317,19 @@ img,svg{display:block;max-width:100%}
 .type .time .i{width:13px;height:13px}
 .types-note{margin-top:16px;font-size:.82rem;color:var(--muted);line-height:1.7}
 .types-note b{color:var(--ink2)}
+
+/* ================= blog strip ================= */
+.blog-strip{display:grid;gap:12px;margin-top:clamp(24px,3.6vw,34px)}
+@media (min-width:700px){.blog-strip{grid-template-columns:repeat(3,1fr);gap:14px}}
+.bs-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 16px 18px;text-decoration:none;box-shadow:var(--shadow-sm);transition:border-color .18s,box-shadow .18s,transform .18s}
+.bs-card:hover{border-color:rgba(18,180,138,.42);transform:translateY(-2px);box-shadow:var(--shadow)}
+.bs-card .cat{font-size:.68rem;font-weight:800;color:var(--brand-ink);letter-spacing:.02em}
+.bs-card b{font-size:.94rem;font-weight:800;line-height:1.45;color:var(--ink)}
+.bs-card span{font-size:.79rem;color:var(--muted);line-height:1.6}
+.bs-card .go{margin-top:auto;display:inline-flex;align-items:center;gap:.35em;font-size:.78rem;font-weight:800;color:var(--brand-ink)}
+.bs-card .go .i{width:14px;height:14px}
+.bs-more{display:inline-flex;align-items:center;gap:.45em;margin-top:18px;text-decoration:none;font-size:.88rem;font-weight:800;color:var(--brand-ink)}
+.bs-more .i{width:16px;height:16px}
 
 /* ================= process ================= */
 .flow{display:grid;gap:10px;margin-top:clamp(26px,4vw,38px);counter-reset:flow}
@@ -543,6 +560,7 @@ form .btn{margin-top:16px}
       <span><b>청호클린텍</b><i>AIRCON CARE</i></span>
     </a>
     <div class="top-actions">
+      <a class="top-blog" href="aircon-blog/index.html">에어컨 분해청소 블로그<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a class="top-tel" href="tel:01045811524" aria-label="010-4581-1524로 전화 상담">
         <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>010-4581-1524</span>
       </a>
@@ -786,6 +804,38 @@ form .btn{margin-top:16px}
         </div>
       </li>
     </ol>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="sec" id="blog" style="border-top:1px solid var(--line2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">BLOG</p>
+      <h2>뜯어서 씻는 사람이 쓴 글</h2>
+      <p>분해 순서, 냄새 원인, 여러 대 일정 잡는 법처럼 상담 때 자주 받는 질문을 글로 정리했습니다. 결정 전에 읽어 보시면 도움이 됩니다.</p>
+    </div>
+    <div class="blog-strip">
+      <a class="bs-card" href="aircon-blog/system-aircon-cleaning.html">
+        <span class="cat">시스템·천장형</span>
+        <b>천장형 4WAY, 어디까지 뜯고 어떻게 씻나</b>
+        <span>흡입 그릴부터 드레인 팬까지. 실제로 여는 순서와 부분 분해 기준.</span>
+        <span class="go">글 읽기<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="bs-card" href="aircon-blog/wall-stand-aircon-cleaning.html">
+        <span class="cat">가정·벽걸이·스탠드</span>
+        <b>필터만 씻어서는 안 되는 이유</b>
+        <span>필터 뒤 시로코팬과 열교환기, 배수 트레이. 집에서 할 수 있는 범위까지.</span>
+        <span class="go">글 읽기<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="bs-card" href="aircon-blog/mold-smell-causes.html">
+        <span class="cat">냄새·관리</span>
+        <b>에어컨 곰팡이 냄새, 원인 5가지</b>
+        <span>언제 나는 냄새인지로 원인을 좁히는 방법과 확인 순서.</span>
+        <span class="go">글 읽기<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+    <a class="bs-more" href="aircon-blog/index.html">에어컨 분해청소 블로그 전체 보기<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </section>
 
@@ -1114,6 +1164,7 @@ form .btn{margin-top:16px}
         <a href="https://cheongho-cleantek.github.io/ilsan-cleaning.html">일산 출장 청소</a>
         <a href="https://cheongho-cleantek.github.io/ilsan-wax.html">일산 바닥 왁스코팅</a>
         <a href="office.html">사무실 정기관리</a>
+        <a href="aircon-blog/index.html">에어컨 분해청소 블로그</a>
         <a href="tel:01046685982">010-4668-5982</a>
         <a href="mailto:pharaoh1@hanmail.net">pharaoh1@hanmail.net</a>
         <a href="https://blog.naver.com/cheongho_cleantek" target="_blank" rel="noopener">네이버 블로그</a>

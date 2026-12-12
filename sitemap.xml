@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://cheongho-cleantek.github.io/aircon.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -64,6 +64,60 @@
     <image:image>
       <image:loc>https://cheongho-cleantek.github.io/images/aircon-og.jpg</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/aircon-og.jpg</image:loc>
+      <image:title>청호클린텍 에어컨 분해청소 전문 블로그</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/system-aircon-cleaning.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/hanam-aircon.jpg</image:loc>
+      <image:title>천장형 4WAY 에어컨 실내기 분해 세척</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/wall-stand-aircon-cleaning.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/mold-smell-causes.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/office-bulk-aircon-time.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cheongho-cleantek.github.io/images/office-after.jpg</image:loc>
+      <image:title>사무실 천장형 에어컨 청소 후 사무 공간</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/energy-efficiency-preseason.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cheongho-cleantek.github.io/aircon-blog/seoul-gyeonggi-checklist.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cheongho-cleantek.github.io/ilsan-wax.html</loc>
