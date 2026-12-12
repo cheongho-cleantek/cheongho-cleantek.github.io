@@ -507,6 +507,7 @@ img,svg{display:block;max-width:100%}
 }
 .tb-nav a:hover{opacity:1;background:rgba(128,160,175,.14)}
 .tb-nav a[aria-current="true"]{opacity:1;background:rgba(128,160,175,.16)}
+.tb-nav a.nav-new{box-shadow:inset 0 0 0 1px rgba(18,180,138,.45);opacity:.95}
 .subnav a[aria-current="true"]{color:#fff;border-color:rgba(140,235,214,.5);background:rgba(140,235,214,.12)}
 .tb-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
 .icon-btn{
@@ -532,12 +533,17 @@ img,svg{display:block;max-width:100%}
   .tb-nav{margin-left:auto}
   .tb-actions{margin-left:0}
 }
-/* 메뉴가 7개로 늘어 900~1140px 구간에서 상단이 넘치지 않도록 압축 */
+/* 메뉴가 9개로 늘어 900~1139px 구간에서 상단이 넘치지 않도록 압축 (전화번호는 아이콘만) */
 @media (min-width:900px) and (max-width:1139px){
-  .tb-in{gap:10px}
-  .tb-nav a{padding:.46em .45em;font-size:.8rem}
-  .brand-txt b{font-size:1.06rem}
-  .btn-call{padding:.48em .7em;font-size:.8rem}
+  .tb-in{gap:8px}
+  .tb-nav{gap:0}
+  .tb-nav a{padding:.44em .32em;font-size:.76rem}
+  .brand-txt b{font-size:1.02rem}
+  .btn-call{padding:.48em;width:38px;height:38px;justify-content:center}
+  .btn-call span{display:none}
+}
+@media (min-width:1140px) and (max-width:1439px){
+  .tb-nav a{padding:.46em .55em;font-size:.84rem}
 }
 
 /* ============ hero ============ */
@@ -573,6 +579,7 @@ img,svg{display:block;max-width:100%}
   transition:background .16s,color .16s,border-color .16s;
 }
 .subnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.subnav a.hot{color:#fff;font-weight:700;border-color:rgba(140,235,214,.55);background:rgba(140,235,214,.16)}
 @media (min-width:900px){.subnav{display:none}}
 
 .hero-grid{display:grid;gap:clamp(30px,5vw,54px);align-items:center}
@@ -1088,6 +1095,32 @@ html.no-scroll{overflow:hidden}
 @media (max-width:480px){.wax-points li{grid-template-columns:1fr;gap:.2em}}
 .wax-cta{display:flex;flex-wrap:wrap;gap:9px;margin-top:clamp(18px,2.8vw,24px)}
 
+/* ============ aircon quick links ============ */
+.quick{padding:clamp(34px,5vw,58px) 0}
+.quick-grid{display:grid;gap:12px;margin-top:clamp(18px,2.8vw,26px)}
+@media (min-width:760px){.quick-grid{grid-template-columns:repeat(2,1fr);gap:14px}}
+.quick-card{
+  display:flex;gap:.9rem;min-width:0;
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;
+  padding:1.15rem 1.15rem 1.1rem;text-decoration:none;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.quick-card:hover{transform:translateY(-3px);border-color:rgba(18,180,138,.45);box-shadow:var(--shadow-sm)}
+.quick-card:active{transform:translateY(-1px) scale(.995)}
+.quick-card.is-blog{border-color:rgba(46,124,246,.26)}
+.qc-ic{
+  width:46px;height:46px;flex:0 0 auto;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(18,180,138,.16),rgba(46,124,246,.13));
+  border:1px solid rgba(18,180,138,.20);color:var(--emerald-ink);
+}
+.qc-ic .i{width:23px;height:23px}
+.quick-card.is-blog .qc-ic{background:linear-gradient(135deg,rgba(46,124,246,.16),rgba(91,214,192,.14));border-color:rgba(46,124,246,.22);color:#2E7CF6}
+.qc-body{min-width:0;display:block}
+.qc-body b{display:block;font-family:var(--font-display);font-weight:400;font-size:1.08rem;line-height:1.3}
+.qc-body i{display:block;font-style:normal;font-size:.83rem;line-height:1.62;color:var(--ink-2);margin-top:.32em}
+.qc-go{display:inline-flex;align-items:center;gap:.35em;margin-top:.6em;font-size:.82rem;font-weight:700;color:var(--emerald-ink)}
+.qc-go .i{width:15px;height:15px}
+
 /* ============ reveal ============ */
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
@@ -1128,6 +1161,7 @@ html.no-scroll{overflow:hidden}
   <symbol id="i-rug" viewBox="0 0 24 24"><rect x="4.2" y="5.8" width="15.6" height="12.4" rx="1.4"/><path d="M7 5.8v-2M12 5.8v-2M17 5.8v-2M7 18.2v2M12 18.2v2M17 18.2v2"/><rect x="7.6" y="8.9" width="8.8" height="6.2" rx=".8"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.6 10.8L12 4l8.4 6.8"/><path d="M5.6 9.6V20a1 1 0 0 0 1 1h10.8a1 1 0 0 0 1-1V9.6"/><path d="M10 21v-5h4v5"/></symbol>
   <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5.2 7.2h13.6l-1.2 12a1.6 1.6 0 0 1-1.6 1.5H8a1.6 1.6 0 0 1-1.6-1.5l-1.2-12z"/><path d="M9.4 7.2V5.4A1.2 1.2 0 0 1 10.6 4.2h2.8a1.2 1.2 0 0 1 1.2 1.2v1.8"/><path d="M10.2 11v5.6M13.8 11v5.6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.2A1.7 1.7 0 0 1 5.7 3.5H11v17H5.7A1.7 1.7 0 0 1 4 18.8Z"/><path d="M20 5.2a1.7 1.7 0 0 0-1.7-1.7H13v17h5.3A1.7 1.7 0 0 0 20 18.8Z"/></symbol>
 </svg>
 
 <header class="topbar" id="topbar">
@@ -1148,6 +1182,8 @@ html.no-scroll{overflow:hidden}
     <nav class="tb-nav" aria-label="주요 메뉴">
       <a href="#services">서비스</a>
       <a href="https://cheongho-cleantek.github.io/ilsan-wax.html">왁스코팅</a>
+      <a href="aircon.html">에어컨 분해청소</a>
+      <a class="nav-new" href="aircon-blog/">에어컨 블로그</a>
       <a href="office.html">사무실 관리</a>
       <a href="#work">시공사례</a>
       <a href="#process">진행과정</a>
@@ -1170,13 +1206,14 @@ html.no-scroll{overflow:hidden}
   <section class="hero" id="top">
     <div class="wrap">
       <nav class="subnav" aria-label="바로가기">
+        <a class="hot" href="aircon.html">에어컨 분해청소</a>
+        <a class="hot" href="aircon-blog/">에어컨 블로그</a>
         <a href="#services">전문 청소</a>
         <a href="#ilsan">출장 지역</a>
         <a href="#work">시공 사례</a>
         <a href="#process">진행 과정</a>
         <a href="#quote">간편 견적</a>
         <a href="office.html">사무실 정기관리</a>
-        <a href="aircon.html">에어컨 분해 청소</a>
         <a href="#contact">문의</a>
       </nav>
       <div class="hero-grid">
@@ -1217,6 +1254,35 @@ html.no-scroll{overflow:hidden}
         <div><b>12<small>가지</small></b><span>전문 청소 분야</span></div>
         <div><b>17<small>건</small></b><span>소개하는 시공 사례</span></div>
         <div><b class="wide-num">서울·경기</b><span>전 지역 출장</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== aircon quick links ===== -->
+  <section class="sec quick sec-alt" id="aircon">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span class="dot"></span>AIRCON CARE</p>
+        <h2>에어컨 분해청소, 따로 정리했습니다</h2>
+        <p>가정용 벽걸이·스탠드부터 매장·사무실 천장형 4WAY, 공장 대형 실내기까지. 분해 세척 안내와 현장에서 쓰는 기준을 두 페이지에 모았습니다.</p>
+      </div>
+      <div class="quick-grid">
+        <a class="quick-card reveal" href="aircon.html">
+          <span class="qc-ic"><svg class="i" aria-hidden="true"><use href="#i-aircon"/></svg></span>
+          <span class="qc-body">
+            <b>에어컨 분해청소 안내</b>
+            <i>벽걸이·스탠드·천장형 4WAY·업소용 다중 실내기·실외기. 기종과 대수로 예상 작업 시간을 확인하고 상담을 신청할 수 있습니다.</i>
+            <span class="qc-go">안내 페이지 보기<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
+        <a class="quick-card is-blog reveal" href="aircon-blog/">
+          <span class="qc-ic"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></span>
+          <span class="qc-body">
+            <b>에어컨 분해청소 블로그</b>
+            <i>분해 순서, 송풍팬·열교환기 세척, 곰팡이 냄새 원인, 매장 여러 대 일정 잡는 법, 출장 준비 체크리스트를 현장 기준으로 정리했습니다.</i>
+            <span class="qc-go">블로그 글 보기<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
       </div>
     </div>
   </section>
@@ -1659,6 +1725,7 @@ html.no-scroll{overflow:hidden}
         <a href="https://cheongho-cleantek.github.io/ilsan-cleaning.html">일산 출장 청소</a>
         <a href="office.html">사무실 정기관리·견적계산기</a>
         <a href="aircon.html">에어컨 분해 청소</a>
+        <a href="aircon-blog/">에어컨 분해청소 블로그</a>
         <a href="https://blog.naver.com/cheongho_cleantek" target="_blank" rel="noopener">네이버 블로그</a>
         <a href="https://www.instagram.com/cheongho_clean/" target="_blank" rel="noopener noreferrer">인스타그램</a>
         <span>일산 · 서울 · 경기 전 지역 출장</span>
@@ -2049,6 +2116,7 @@ html.no-scroll{overflow:hidden}
     }
     if(s.id === 'aircon'){
       html += '<p style="margin-top:14px"><a href="aircon.html" style="display:inline-flex;align-items:center;gap:.4em;font-weight:800;color:var(--emerald-ink);text-decoration:none;border-bottom:1px solid rgba(6,121,90,.35);padding-bottom:1px">에어컨 분해 청소 안내 자세히 보기' + ico('i-arrow') + '</a></p>';
+      html += '<p style="margin-top:10px"><a href="aircon-blog/" style="display:inline-flex;align-items:center;gap:.4em;font-weight:800;color:var(--emerald-ink);text-decoration:none;border-bottom:1px solid rgba(6,121,90,.35);padding-bottom:1px">에어컨 분해청소 블로그 보기' + ico('i-arrow') + '</a></p>';
     }
     html += '<div class="m-cta">' +
       '<a class="btn btn-primary" href="tel:01045811524">' + ico('i-phone') + '전화 상담</a>' +

@@ -175,10 +175,16 @@ img,svg{display:block;max-width:100%}
 .top-tel .i{width:16px;height:16px}
 .top-cta{display:none}
 @media (min-width:720px){.top-cta{display:inline-flex;padding:.56em 1.1em;font-size:.85rem}}
-.top-blog{display:none;align-items:center;gap:.4em;text-decoration:none;font-size:.84rem;font-weight:800;color:var(--ink2);padding:.5em .7em;border-radius:999px;transition:background .16s,color .16s}
+.top-blog{display:inline-flex;align-items:center;gap:.4em;text-decoration:none;font-size:.84rem;font-weight:800;color:var(--ink2);padding:.5em .7em;border-radius:999px;transition:background .16s,color .16s,border-color .16s}
 .top-blog:hover{background:var(--brand-soft);color:var(--brand-ink)}
 .top-blog .i{width:15px;height:15px}
-@media (min-width:900px){.top-blog{display:inline-flex}}
+.top-blog .tb-ar{width:14px;height:14px}
+/* 모바일에서는 블로그 링크를 아이콘 버튼으로 항상 노출 */
+@media (max-width:899px){
+  .top-blog{padding:0;width:38px;height:38px;justify-content:center;border:1px solid var(--line);border-radius:50%}
+  .top-blog .tb-txt,.top-blog .tb-ar{display:none}
+  .top-blog .i{width:17px;height:17px}
+}
 @media (max-width:519px){.top-tel span{display:none}.top-tel{padding:.5em;width:38px;height:38px;justify-content:center}}
 
 /* ================= hero ================= */
@@ -531,6 +537,7 @@ form .btn{margin-top:16px}
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 19 6v6.1c0 4.2-2.9 7.4-7 8.7-4.1-1.3-7-4.5-7-8.7V6l7-2.8Z"/><path d="m9 11.8 2.1 2.1L15.2 10"/></symbol>
   <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2.8 20.2a6.2 6.2 0 0 1 12.4 0"/><path d="M16.2 5.1a3.4 3.4 0 0 1 0 6.4M17.6 14.4a6.2 6.2 0 0 1 3.6 5.6"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3.5h7.4L19 9.1v11.4H6Z"/><path d="M13.2 3.6v5.7h5.6M9 13h6M9 16.3h6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.2A1.7 1.7 0 0 1 5.7 3.5H11v17H5.7A1.7 1.7 0 0 1 4 18.8Z"/><path d="M20 5.2a1.7 1.7 0 0 0-1.7-1.7H13v17h5.3A1.7 1.7 0 0 0 20 18.8Z"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.6V12l3 1.9"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.4-5.6 6.4-10.4A6.4 6.4 0 0 0 5.6 10.6C5.6 15.4 12 21 12 21Z"/><circle cx="12" cy="10.4" r="2.4"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.2 8.2 0 0 1-8.2 8.2 8.6 8.6 0 0 1-3.4-.7L4 20.4l1.5-4.5a8.2 8.2 0 1 1 15-4.4Z"/></symbol>
@@ -560,7 +567,7 @@ form .btn{margin-top:16px}
       <span><b>청호클린텍</b><i>AIRCON CARE</i></span>
     </a>
     <div class="top-actions">
-      <a class="top-blog" href="aircon-blog/index.html">에어컨 분해청소 블로그<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="top-blog" href="aircon-blog/index.html" aria-label="에어컨 분해청소 블로그"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg><span class="tb-txt">에어컨 분해청소 블로그</span><svg class="i tb-ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a class="top-tel" href="tel:01045811524" aria-label="010-4581-1524로 전화 상담">
         <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>010-4581-1524</span>
       </a>
